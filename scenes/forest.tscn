@@ -15,7 +15,7 @@ ambient_light_color = Color(0.019607844, 0.03137255, 0.0627451, 1)
 ambient_light_energy = 0.2
 fog_enabled = true
 fog_light_color = Color(0.00312181, 0.0031220373, 0.05563522, 1)
-fog_density = 0.08
+fog_density = 0.2338
 
 [node name="Forest" type="Node3D" unique_id=1090131374]
 
