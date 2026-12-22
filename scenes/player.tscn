@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://c25fxvsowavg8"]
 
 [ext_resource type="Script" uid="uid://dwe2js17n3tdw" path="res://scripts/player.gd" id="1_3vyb7"]
+[ext_resource type="PackedScene" uid="uid://c1tdk1dg4lkky" path="res://assets/objects/flashlight.glb" id="2_g2els"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_u8vuu"]
 height = 2.0390625
@@ -21,7 +22,7 @@ fill = 1
 fill_from = Vector2(0.48421052, 0.58947366)
 fill_to = Vector2(0.58947366, 0.6052632)
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_3vyb7"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_g2els"]
 transparency = 1
 albedo_texture = SubResource("GradientTexture2D_3vyb7")
 billboard_mode = 3
@@ -30,7 +31,7 @@ particles_anim_v_frames = 1
 particles_anim_loop = false
 
 [sub_resource type="QuadMesh" id="QuadMesh_3vyb7"]
-material = SubResource("StandardMaterial3D_3vyb7")
+material = SubResource("StandardMaterial3D_g2els")
 size = Vector2(0.5, 0.5)
 
 [node name="Player" type="CharacterBody3D" unique_id=131165678]
@@ -42,6 +43,9 @@ shape = SubResource("CapsuleShape3D_u8vuu")
 
 [node name="Head" type="Node3D" parent="." unique_id=1439996353]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.6, 0)
+
+[node name="Flashlight" parent="Head" unique_id=791028457 instance=ExtResource("2_g2els")]
+transform = Transform3D(-1.9926503, 0, -0.1713037, 0, 2, 0, 0.1713037, 0, -1.9926503, 0.35513803, 0.070251465, -0.3759244)
 
 [node name="Camera3D" type="Camera3D" parent="Head" unique_id=902234620]
 
