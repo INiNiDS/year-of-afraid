@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://cvabqgmkimit2"]
+
+[ext_resource type="PackedScene" uid="uid://b82u11mu0o1uy" path="res://assets/objects/tree_pineTallD.glb" id="1_xijx7"]
+[ext_resource type="PackedScene" uid="uid://c25fxvsowavg8" path="res://scenes/player.tscn" id="2_0afsd"]
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_3y7o3"]
+size = Vector2(100, 100)
+
+[sub_resource type="WorldBoundaryShape3D" id="WorldBoundaryShape3D_k6hos"]
+
+[sub_resource type="Environment" id="Environment_k6hos"]
+background_mode = 1
+background_color = Color(0.019607844, 0.03137255, 0.0627451, 1)
+ambient_light_color = Color(0.019607844, 0.03137255, 0.0627451, 1)
+ambient_light_energy = 0.2
+fog_enabled = true
+fog_light_color = Color(0.00312181, 0.0031220373, 0.05563522, 1)
+fog_density = 0.08
+
+[node name="Forest" type="Node3D" unique_id=1090131374]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=965378174]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="StaticBody3D" unique_id=1340865598]
+mesh = SubResource("PlaneMesh_3y7o3")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=865725765]
+shape = SubResource("WorldBoundaryShape3D_k6hos")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=628286795]
+environment = SubResource("Environment_k6hos")
+
+[node name="tree_pineTallD2" parent="." unique_id=209834804 instance=ExtResource("1_xijx7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.3242713, 0.05, 0.6661298)
+
+[node name="tree_pineTallD2" parent="tree_pineTallD2" unique_id=811785236 instance=ExtResource("1_xijx7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1097759, 0.05, 0.6661298)
+
+[node name="tree_pineTallD3" parent="tree_pineTallD2" unique_id=1612951317 instance=ExtResource("1_xijx7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.67081416, 0.05, -0.18449426)
+
+[node name="tree_pineTallD2" parent="tree_pineTallD2/tree_pineTallD3" unique_id=1735789013 instance=ExtResource("1_xijx7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1097759, 0.05, 0.6661298)
+
+[node name="Player" parent="." unique_id=131165678 instance=ExtResource("2_0afsd")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.44818747, 0)

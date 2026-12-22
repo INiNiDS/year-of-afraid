@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://c25fxvsowavg8"]
+
+[ext_resource type="Script" uid="uid://dwe2js17n3tdw" path="res://scripts/player.gd" id="1_3vyb7"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_u8vuu"]
+height = 2.0390625
+
+[node name="Player" type="CharacterBody3D" unique_id=131165678]
+script = ExtResource("1_3vyb7")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=269469522]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.0368778, 0)
+shape = SubResource("CapsuleShape3D_u8vuu")
+
+[node name="Head" type="Node3D" parent="." unique_id=1439996353]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.6, 0)
+
+[node name="Camera3D" type="Camera3D" parent="Head" unique_id=902234620]
+
+[node name="SpotLight3D" type="SpotLight3D" parent="Head" unique_id=1201665032]
+light_energy = 3.0
+shadow_enabled = true
+spot_range = 180.0
+spot_angle = 32.0
