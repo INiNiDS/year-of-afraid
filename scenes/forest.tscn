@@ -22,6 +22,7 @@ fog_density = 0.08
 [node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=965378174]
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="StaticBody3D" unique_id=1340865598]
+transform = Transform3D(-0.8411712, 0, -0.54076886, 0, 1, 0, 0.54076886, 0, -0.8411712, 0, 0, 0)
 mesh = SubResource("PlaneMesh_3y7o3")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=865725765]
@@ -31,7 +32,7 @@ shape = SubResource("WorldBoundaryShape3D_k6hos")
 environment = SubResource("Environment_k6hos")
 
 [node name="tree_pineTallD2" parent="." unique_id=209834804 instance=ExtResource("1_xijx7")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.3242713, 0.05, 0.6661298)
+transform = Transform3D(2.5, 0, 0, 0, 4, 0, 0, 0, 2.5, -1.3298413, -0.010205459, 0.66809154)
 
 [node name="tree_pineTallD2" parent="tree_pineTallD2" unique_id=811785236 instance=ExtResource("1_xijx7")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1097759, 0.05, 0.6661298)

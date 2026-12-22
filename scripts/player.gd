@@ -6,7 +6,20 @@ const JUMP_VELOCITY: float = 4.5
 
 const SENSIVITY: float = 0.0025
 
-@onready var head: Node2D = $Head
+@onready var head: Node3D = $Head 
+
+func _input(event: InputEvent) -> void:
+	Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
+
+func _unhandled_input(event: InputEvent) -> void:
+	if event is InputEventMouseButton and event.pressed:
+		Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
+	elif event.is_action_pressed("ui_cancel"):
+		Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
+	elif event is InputEventMouseMotion and Input.mouse_mode == Input.MOUSE_MODE_CAPTURED:
+		rotate_y(-event.relative.x * SENSIVITY)
+		head.rotate_x(-event.relative.y * SENSIVITY)
+		head.rotation.x = clamp(head.rotation.x, deg_to_rad(-80), deg_to_rad(80))
 
 func _physics_process(delta: float) -> void:
 	# Add the gravity.
