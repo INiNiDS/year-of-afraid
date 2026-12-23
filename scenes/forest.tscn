@@ -1,10 +1,19 @@
 [gd_scene format=3 uid="uid://cvabqgmkimit2"]
 
-[ext_resource type="PackedScene" uid="uid://b82u11mu0o1uy" path="res://assets/objects/tree_pineTallD.glb" id="1_xijx7"]
 [ext_resource type="PackedScene" uid="uid://c25fxvsowavg8" path="res://scenes/player.tscn" id="2_0afsd"]
+[ext_resource type="Script" uid="uid://dgqq1tf8prx5s" path="res://addons/proton_scatter/src/scatter.gd" id="2_ercsu"]
+[ext_resource type="Script" uid="uid://ba8jou0xje0c7" path="res://addons/proton_scatter/src/stack/modifier_stack.gd" id="3_j3csf"]
+[ext_resource type="Script" uid="uid://b5s7ggmsi8g5u" path="res://addons/proton_scatter/src/modifiers/base_modifier.gd" id="4_dabdc"]
+[ext_resource type="Script" uid="uid://gjjh4mw1wn51" path="res://addons/proton_scatter/src/modifiers/create_inside_random.gd" id="5_cf55d"]
+[ext_resource type="Script" uid="uid://b0332hlb7q5t1" path="res://addons/proton_scatter/src/modifiers/randomize_transforms.gd" id="6_di0nb"]
+[ext_resource type="Script" uid="uid://dc4rwlje6dfca" path="res://addons/proton_scatter/src/modifiers/relax.gd" id="7_pyn53"]
+[ext_resource type="Script" uid="uid://it6ja2wjneak" path="res://addons/proton_scatter/src/modifiers/project_on_geometry.gd" id="8_uwbj1"]
+[ext_resource type="Script" uid="uid://c85i0481q4uog" path="res://addons/proton_scatter/src/scatter_item.gd" id="9_i1j6r"]
+[ext_resource type="Script" uid="uid://dx7e7heldjwmg" path="res://addons/proton_scatter/src/scatter_shape.gd" id="10_3akcx"]
+[ext_resource type="Script" uid="uid://ba7ljvtfgk4cp" path="res://addons/proton_scatter/src/shapes/sphere_shape.gd" id="11_3h1w1"]
 
 [sub_resource type="PlaneMesh" id="PlaneMesh_3y7o3"]
-size = Vector2(100, 100)
+size = Vector2(10000, 10000)
 
 [sub_resource type="WorldBoundaryShape3D" id="WorldBoundaryShape3D_k6hos"]
 
@@ -17,12 +26,79 @@ fog_enabled = true
 fog_light_color = Color(0.00312181, 0.0031220373, 0.05563522, 1)
 fog_density = 0.2338
 
+[sub_resource type="Resource" id="Resource_qavbn"]
+script = ExtResource("5_cf55d")
+amount = 3000
+restrict_height = true
+reference_frame = 1
+
+[sub_resource type="Resource" id="Resource_c2vyo"]
+script = ExtResource("6_di0nb")
+position = Vector3(0.15, 0.15, 0.15)
+reference_frame = 2
+
+[sub_resource type="Resource" id="Resource_65srx"]
+script = ExtResource("7_pyn53")
+offset_step = 0.2
+consecutive_step_multiplier = 0.75
+restrict_height = true
+
+[sub_resource type="Resource" id="Resource_di3lw"]
+script = ExtResource("8_uwbj1")
+ray_length = 5.0
+ray_offset = 5.0
+remove_points_on_miss = false
+
+[sub_resource type="Resource" id="Resource_8wf4g"]
+script = ExtResource("3_j3csf")
+stack = Array[ExtResource("4_dabdc")]([SubResource("Resource_qavbn"), SubResource("Resource_c2vyo"), SubResource("Resource_65srx"), SubResource("Resource_di3lw")])
+
+[sub_resource type="Resource" id="Resource_i1j6r"]
+script = ExtResource("11_3h1w1")
+radius = 300.0
+metadata/_custom_type_script = "uid://ba7ljvtfgk4cp"
+
+[sub_resource type="Resource" id="Resource_ercsu"]
+script = ExtResource("11_3h1w1")
+radius = 200.0
+
+[sub_resource type="Resource" id="Resource_j3csf"]
+script = ExtResource("5_cf55d")
+amount = 3000
+restrict_height = true
+reference_frame = 1
+
+[sub_resource type="Resource" id="Resource_dabdc"]
+script = ExtResource("6_di0nb")
+position = Vector3(0.15, 0.15, 0.15)
+reference_frame = 2
+
+[sub_resource type="Resource" id="Resource_cf55d"]
+script = ExtResource("7_pyn53")
+offset_step = 0.2
+consecutive_step_multiplier = 0.75
+restrict_height = true
+
+[sub_resource type="Resource" id="Resource_di0nb"]
+script = ExtResource("8_uwbj1")
+ray_length = 5.0
+ray_offset = 5.0
+remove_points_on_miss = false
+
+[sub_resource type="Resource" id="Resource_pyn53"]
+script = ExtResource("3_j3csf")
+stack = Array[ExtResource("4_dabdc")]([SubResource("Resource_j3csf"), SubResource("Resource_dabdc"), SubResource("Resource_cf55d"), SubResource("Resource_di0nb")])
+
+[sub_resource type="Resource" id="Resource_uwbj1"]
+script = ExtResource("11_3h1w1")
+radius = 160.0
+
 [node name="Forest" type="Node3D" unique_id=1090131374]
 
 [node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=965378174]
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="StaticBody3D" unique_id=1340865598]
-transform = Transform3D(-0.8411712, 0, -0.54076886, 0, 1, 0, 0.54076886, 0, -0.8411712, 0, 0, 0)
+transform = Transform3D(-0.8411712, 0, -0.54076886, 0, 1, 0, 0.54076886, 0, -0.8411712, 0.21916962, 0.031425476, -0.14295197)
 mesh = SubResource("PlaneMesh_3y7o3")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=865725765]
@@ -31,17 +107,49 @@ shape = SubResource("WorldBoundaryShape3D_k6hos")
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=628286795]
 environment = SubResource("Environment_k6hos")
 
-[node name="tree_pineTallD2" parent="." unique_id=209834804 instance=ExtResource("1_xijx7")]
-transform = Transform3D(2.5, 0, 0, 0, 4, 0, 0, 0, 2.5, -1.3298413, -0.010205459, 0.66809154)
-
-[node name="tree_pineTallD2" parent="tree_pineTallD2" unique_id=811785236 instance=ExtResource("1_xijx7")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1097759, 0.05, 0.6661298)
-
-[node name="tree_pineTallD3" parent="tree_pineTallD2" unique_id=1612951317 instance=ExtResource("1_xijx7")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.67081416, 0.05, -0.18449426)
-
-[node name="tree_pineTallD2" parent="tree_pineTallD2/tree_pineTallD3" unique_id=1735789013 instance=ExtResource("1_xijx7")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1097759, 0.05, 0.6661298)
-
 [node name="Player" parent="." unique_id=131165678 instance=ExtResource("2_0afsd")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.44818747, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 151.40247, -0.44818747, 0)
+
+[node name="ProtonScatter" type="Node3D" parent="." unique_id=1673765337]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.8256035, 0, 0)
+script = ExtResource("2_ercsu")
+keep_static_colliders = true
+modifier_stack = SubResource("Resource_8wf4g")
+Performance/use_chunks = true
+Performance/chunk_dimensions = Vector3(15, 15, 15)
+metadata/_custom_type_script = "uid://dgqq1tf8prx5s"
+
+[node name="ScatterItem" type="Node3D" parent="ProtonScatter" unique_id=1928929558]
+script = ExtResource("9_i1j6r")
+source_scale_multiplier = 3.0
+path = "uid://dlpxll7or4ohr"
+
+[node name="ScatterShape" type="Node3D" parent="ProtonScatter" unique_id=652521016]
+transform = Transform3D(1, 0, -2.98023e-08, 0, 1, 0, 2.98023e-08, 0, 1, -23.497406, 0, 0)
+script = ExtResource("10_3akcx")
+shape = SubResource("Resource_i1j6r")
+
+[node name="ScatterShape2" type="Node3D" parent="ProtonScatter" unique_id=413130763]
+transform = Transform3D(1, 0, -2.98023e-08, 0, 1, 0, 2.98023e-08, 0, 1, -23.497406, 0, 0)
+script = ExtResource("10_3akcx")
+negative = true
+shape = SubResource("Resource_ercsu")
+
+[node name="ProtonScatter2" type="Node3D" parent="." unique_id=1939646588]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.8256035, 0, 0)
+script = ExtResource("2_ercsu")
+keep_static_colliders = true
+modifier_stack = SubResource("Resource_pyn53")
+Performance/use_chunks = true
+Performance/chunk_dimensions = Vector3(15, 15, 15)
+metadata/_custom_type_script = "uid://dgqq1tf8prx5s"
+
+[node name="ScatterItem" type="Node3D" parent="ProtonScatter2" unique_id=947240345]
+script = ExtResource("9_i1j6r")
+source_scale_multiplier = 3.0
+path = "uid://dlpxll7or4ohr"
+
+[node name="ScatterShape" type="Node3D" parent="ProtonScatter2" unique_id=1382940126]
+transform = Transform3D(1, 0, -2.98023e-08, 0, 1, 0, 2.98023e-08, 0, 1, -23.497406, 0, 0)
+script = ExtResource("10_3akcx")
+shape = SubResource("Resource_uwbj1")
