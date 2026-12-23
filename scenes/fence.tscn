@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://bp4fbvpnyboxm"]
+
+[ext_resource type="PackedScene" uid="uid://bow3sras4b8lj" path="res://assets/objects/fence_bend.glb" id="1_tphf0"]
+
+[node name="Fence" type="StaticBody3D" unique_id=468911740]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1773828852]
+
+[node name="fence_bend2" parent="." unique_id=1000936984 instance=ExtResource("1_tphf0")]

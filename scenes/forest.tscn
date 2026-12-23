@@ -11,6 +11,7 @@
 [ext_resource type="Script" uid="uid://c85i0481q4uog" path="res://addons/proton_scatter/src/scatter_item.gd" id="9_i1j6r"]
 [ext_resource type="Script" uid="uid://dx7e7heldjwmg" path="res://addons/proton_scatter/src/scatter_shape.gd" id="10_3akcx"]
 [ext_resource type="Script" uid="uid://ba7ljvtfgk4cp" path="res://addons/proton_scatter/src/shapes/sphere_shape.gd" id="11_3h1w1"]
+[ext_resource type="Script" uid="uid://bqpu7no7qljay" path="res://scripts/fences.gd" id="12_j3csf"]
 
 [sub_resource type="PlaneMesh" id="PlaneMesh_3y7o3"]
 size = Vector2(10000, 10000)
@@ -113,7 +114,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 151.40247, -0.44818747, 0)
 [node name="ProtonScatter" type="Node3D" parent="." unique_id=1673765337]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.8256035, 0, 0)
 script = ExtResource("2_ercsu")
-keep_static_colliders = true
 modifier_stack = SubResource("Resource_8wf4g")
 Performance/use_chunks = true
 Performance/chunk_dimensions = Vector3(15, 15, 15)
@@ -138,7 +138,6 @@ shape = SubResource("Resource_ercsu")
 [node name="ProtonScatter2" type="Node3D" parent="." unique_id=1939646588]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.8256035, 0, 0)
 script = ExtResource("2_ercsu")
-keep_static_colliders = true
 modifier_stack = SubResource("Resource_pyn53")
 Performance/use_chunks = true
 Performance/chunk_dimensions = Vector3(15, 15, 15)
@@ -153,3 +152,8 @@ path = "uid://dlpxll7or4ohr"
 transform = Transform3D(1, 0, -2.98023e-08, 0, 1, 0, 2.98023e-08, 0, 1, -23.497406, 0, 0)
 script = ExtResource("10_3akcx")
 shape = SubResource("Resource_uwbj1")
+
+[node name="Fences" type="Node3D" parent="." unique_id=2023473061]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -44.39496, 0, 0)
+script = ExtResource("12_j3csf")
+player_radius = 170.0
