@@ -14,11 +14,6 @@
 [ext_resource type="Script" uid="uid://bqpu7no7qljay" path="res://scripts/fences.gd" id="12_j3csf"]
 [ext_resource type="Script" uid="uid://hh0spjx3yscq" path="res://scripts/snow_2.gd" id="13_dabdc"]
 
-[sub_resource type="PlaneMesh" id="PlaneMesh_3y7o3"]
-size = Vector2(10000, 10000)
-
-[sub_resource type="WorldBoundaryShape3D" id="WorldBoundaryShape3D_k6hos"]
-
 [sub_resource type="Environment" id="Environment_k6hos"]
 background_mode = 1
 background_color = Color(0.019607844, 0.03137255, 0.0627451, 1)
@@ -104,16 +99,6 @@ roughness = 0.95
 
 [node name="Forest" type="Node3D" unique_id=1090131374]
 
-[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=965378174]
-visible = false
-
-[node name="MeshInstance3D" type="MeshInstance3D" parent="StaticBody3D" unique_id=1340865598]
-transform = Transform3D(-0.8411712, 0, -0.54076886, 0, 1, 0, 0.54076886, 0, -0.8411712, 0.8706589, 0.031425476, -0.14295197)
-mesh = SubResource("PlaneMesh_3y7o3")
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=865725765]
-shape = SubResource("WorldBoundaryShape3D_k6hos")
-
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=628286795]
 environment = SubResource("Environment_k6hos")
 
@@ -167,11 +152,14 @@ shape = SubResource("Resource_g34gq")
 [node name="Fences3" type="Node3D" parent="." unique_id=14865950]
 script = ExtResource("12_j3csf")
 player_radius = 165.0
+section_width = 7.0
 
 [node name="Fences4" type="Node3D" parent="." unique_id=1126654065]
 script = ExtResource("12_j3csf")
-player_radius = 195.0
+player_radius = 199.0
+section_width = 7.0
 
 [node name="Snow2" type="MeshInstance3D" parent="." unique_id=1528179259]
 material_override = SubResource("StandardMaterial3D_j3csf")
 script = ExtResource("13_dabdc")
+map_size = 410.0
