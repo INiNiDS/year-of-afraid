@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://gidkb3dygjwu"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_6dngb"]
+roughness = 0.95
+
+[sub_resource type="SphereMesh" id="SphereMesh_k6hos"]
+material = SubResource("StandardMaterial3D_6dngb")
+radial_segments = 16
+rings = 8
+
+[node name="Snow" type="Node3D" unique_id=1174810591]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=489382286]
+transform = Transform3D(1, 0, 0, 0, 0.25, 0, 0, 0, 0.75, 0, 0, 0)
+mesh = SubResource("SphereMesh_k6hos")

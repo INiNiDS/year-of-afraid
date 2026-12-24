@@ -12,6 +12,7 @@
 [ext_resource type="Script" uid="uid://dx7e7heldjwmg" path="res://addons/proton_scatter/src/scatter_shape.gd" id="10_3akcx"]
 [ext_resource type="Script" uid="uid://ba7ljvtfgk4cp" path="res://addons/proton_scatter/src/shapes/sphere_shape.gd" id="11_3h1w1"]
 [ext_resource type="Script" uid="uid://bqpu7no7qljay" path="res://scripts/fences.gd" id="12_j3csf"]
+[ext_resource type="Script" uid="uid://hh0spjx3yscq" path="res://scripts/snow_2.gd" id="13_dabdc"]
 
 [sub_resource type="PlaneMesh" id="PlaneMesh_3y7o3"]
 size = Vector2(10000, 10000)
@@ -98,42 +99,13 @@ radius = 160.0
 script = ExtResource("11_3h1w1")
 radius = 100.0
 
-[sub_resource type="Resource" id="Resource_3akcx"]
-script = ExtResource("5_cf55d")
-amount = 75
-restrict_height = true
-reference_frame = 1
-
-[sub_resource type="Resource" id="Resource_3h1w1"]
-script = ExtResource("6_di0nb")
-position = Vector3(0.15, 0.15, 0.15)
-rotation = Vector3(20, 360, 20)
-scale = Vector3(0.1, 0.1, 0.1)
-reference_frame = 2
-
-[sub_resource type="Resource" id="Resource_lhlip"]
-script = ExtResource("7_pyn53")
-offset_step = 0.2
-consecutive_step_multiplier = 0.75
-restrict_height = true
-
-[sub_resource type="Resource" id="Resource_37aet"]
-script = ExtResource("8_uwbj1")
-ray_length = 5.0
-ray_offset = 5.0
-remove_points_on_miss = false
-
-[sub_resource type="Resource" id="Resource_bjond"]
-script = ExtResource("3_j3csf")
-stack = Array[ExtResource("4_dabdc")]([SubResource("Resource_3akcx"), SubResource("Resource_3h1w1"), SubResource("Resource_lhlip"), SubResource("Resource_37aet")])
-
-[sub_resource type="Resource" id="Resource_g8bsm"]
-script = ExtResource("11_3h1w1")
-radius = 2.0
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_j3csf"]
+roughness = 0.95
 
 [node name="Forest" type="Node3D" unique_id=1090131374]
 
 [node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=965378174]
+visible = false
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="StaticBody3D" unique_id=1340865598]
 transform = Transform3D(-0.8411712, 0, -0.54076886, 0, 1, 0, 0.54076886, 0, -0.8411712, 0.8706589, 0.031425476, -0.14295197)
@@ -200,18 +172,6 @@ player_radius = 165.0
 script = ExtResource("12_j3csf")
 player_radius = 195.0
 
-[node name="Snow" type="Node3D" parent="." unique_id=344433091]
-script = ExtResource("2_ercsu")
-modifier_stack = SubResource("Resource_bjond")
-Performance/use_chunks = true
-Performance/chunk_dimensions = Vector3(15, 15, 15)
-metadata/_custom_type_script = "uid://dgqq1tf8prx5s"
-
-[node name="ScatterItem" type="Node3D" parent="Snow" unique_id=1399122636]
-script = ExtResource("9_i1j6r")
-path = "res://addons/proton_scatter/demos/assets/brick.tscn"
-
-[node name="ScatterShape" type="Node3D" parent="Snow" unique_id=180324622]
-transform = Transform3D(1, 0, -2.98023e-08, 0, 1, 0, 2.98023e-08, 0, 1, 0, 0, 0)
-script = ExtResource("10_3akcx")
-shape = SubResource("Resource_g8bsm")
+[node name="Snow2" type="MeshInstance3D" parent="." unique_id=1528179259]
+material_override = SubResource("StandardMaterial3D_j3csf")
+script = ExtResource("13_dabdc")
