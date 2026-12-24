@@ -99,7 +99,7 @@ radius = 160.0
 [node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=965378174]
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="StaticBody3D" unique_id=1340865598]
-transform = Transform3D(-0.8411712, 0, -0.54076886, 0, 1, 0, 0.54076886, 0, -0.8411712, 0.21916962, 0.031425476, -0.14295197)
+transform = Transform3D(-0.8411712, 0, -0.54076886, 0, 1, 0, 0.54076886, 0, -0.8411712, 0.8706589, 0.031425476, -0.14295197)
 mesh = SubResource("PlaneMesh_3y7o3")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=865725765]
@@ -109,7 +109,7 @@ shape = SubResource("WorldBoundaryShape3D_k6hos")
 environment = SubResource("Environment_k6hos")
 
 [node name="Player" parent="." unique_id=131165678 instance=ExtResource("2_0afsd")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 151.40247, -0.44818747, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 180.9627, -0.44818747, 0)
 
 [node name="ProtonScatter" type="Node3D" parent="." unique_id=1673765337]
 script = ExtResource("2_ercsu")

@@ -3,7 +3,7 @@ extends Node3D
 
 @export var fence: PackedScene = preload("res://scenes/fence_simple.tscn")
 @export var player_radius: float = 40.0 # MMm, shows the radius of player zone
-@export var section_width: float = 1.0 # Don't exactly know but looks like this
+@export var section_width: float = 5.0 # Don't exactly know but looks like this
 
 @export var build: bool = false:
 	set(val):
