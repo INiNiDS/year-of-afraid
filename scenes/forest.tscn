@@ -112,7 +112,6 @@ environment = SubResource("Environment_k6hos")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 151.40247, -0.44818747, 0)
 
 [node name="ProtonScatter" type="Node3D" parent="." unique_id=1673765337]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.8256035, 0, 0)
 script = ExtResource("2_ercsu")
 modifier_stack = SubResource("Resource_8wf4g")
 Performance/use_chunks = true
@@ -125,18 +124,15 @@ source_scale_multiplier = 3.0
 path = "uid://dlpxll7or4ohr"
 
 [node name="ScatterShape" type="Node3D" parent="ProtonScatter" unique_id=652521016]
-transform = Transform3D(1, 0, -2.98023e-08, 0, 1, 0, 2.98023e-08, 0, 1, -23.497406, 0, 0)
 script = ExtResource("10_3akcx")
 shape = SubResource("Resource_i1j6r")
 
 [node name="ScatterShape2" type="Node3D" parent="ProtonScatter" unique_id=413130763]
-transform = Transform3D(1, 0, -2.98023e-08, 0, 1, 0, 2.98023e-08, 0, 1, -23.497406, 0, 0)
 script = ExtResource("10_3akcx")
 negative = true
 shape = SubResource("Resource_ercsu")
 
 [node name="ProtonScatter2" type="Node3D" parent="." unique_id=1939646588]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.8256035, 0, 0)
 script = ExtResource("2_ercsu")
 modifier_stack = SubResource("Resource_pyn53")
 Performance/use_chunks = true
@@ -149,11 +145,14 @@ source_scale_multiplier = 3.0
 path = "uid://dlpxll7or4ohr"
 
 [node name="ScatterShape" type="Node3D" parent="ProtonScatter2" unique_id=1382940126]
-transform = Transform3D(1, 0, -2.98023e-08, 0, 1, 0, 2.98023e-08, 0, 1, -23.497406, 0, 0)
+transform = Transform3D(1, 0, -2.98023e-08, 0, 1, 0, 2.98023e-08, 0, 1, 0, 0, 0)
 script = ExtResource("10_3akcx")
 shape = SubResource("Resource_uwbj1")
 
-[node name="Fences" type="Node3D" parent="." unique_id=2023473061]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -44.39496, 0, 0)
+[node name="Fences3" type="Node3D" parent="." unique_id=14865950]
 script = ExtResource("12_j3csf")
-player_radius = 170.0
+player_radius = 165.0
+
+[node name="Fences4" type="Node3D" parent="." unique_id=1126654065]
+script = ExtResource("12_j3csf")
+player_radius = 195.0
