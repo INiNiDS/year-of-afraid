@@ -152,14 +152,11 @@ shape = SubResource("Resource_g34gq")
 [node name="Fences3" type="Node3D" parent="." unique_id=14865950]
 script = ExtResource("12_j3csf")
 player_radius = 165.0
-section_width = 7.0
 
 [node name="Fences4" type="Node3D" parent="." unique_id=1126654065]
 script = ExtResource("12_j3csf")
 player_radius = 199.0
-section_width = 7.0
 
 [node name="Snow2" type="MeshInstance3D" parent="." unique_id=1528179259]
 material_override = SubResource("StandardMaterial3D_j3csf")
 script = ExtResource("13_dabdc")
-map_size = 410.0
