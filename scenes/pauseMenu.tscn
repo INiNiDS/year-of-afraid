@@ -1,0 +1,61 @@
+[gd_scene format=3 uid="uid://biainyw78frpv"]
+
+[ext_resource type="FontFile" uid="uid://ckl61c6m5m301" path="res://assets/font/PlaypenSans-VariableFont_wght.ttf" id="1_qeqa7"]
+[ext_resource type="Script" uid="uid://uaflmsuwv3cg" path="res://scripts/pause_menu.gd" id="1_r5qvj"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_r5qvj"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[node name="PauseMenu" type="CanvasLayer" unique_id=887255234]
+process_mode = 2
+script = ExtResource("1_r5qvj")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1893726096]
+offset_right = 636.0
+offset_bottom = 359.0
+color = Color(0, 0, 0, 0.49019608)
+
+[node name="Ui" type="Control" parent="ColorRect" unique_id=833426657]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="MarginContainer" type="MarginContainer" parent="ColorRect/Ui" unique_id=659416471]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="ColorRect/Ui/MarginContainer" unique_id=1827735439]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="ColorRect/Ui/MarginContainer/VBoxContainer" unique_id=1463112210]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_qeqa7")
+theme_override_font_sizes/font_size = 48
+text = "YEAR OF AFRAID"
+
+[node name="Control" type="Control" parent="ColorRect/Ui/MarginContainer/VBoxContainer" unique_id=1585661239]
+custom_minimum_size = Vector2(0, 30)
+custom_maximum_size = Vector2(-1, 30)
+layout_mode = 2
+
+[node name="ResumeButon" type="Button" parent="ColorRect/Ui/MarginContainer/VBoxContainer" unique_id=677038679]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_qeqa7")
+theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = SubResource("StyleBoxFlat_r5qvj")
+text = "Resume
+"
+alignment = 0
+
+[node name="ExitButton" type="Button" parent="ColorRect/Ui/MarginContainer/VBoxContainer" unique_id=330311739]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_qeqa7")
+theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = SubResource("StyleBoxFlat_r5qvj")
+text = "Main Menu
+"
+alignment = 0
+
+[connection signal="pressed" from="ColorRect/Ui/MarginContainer/VBoxContainer/ResumeButon" to="." method="_on_resume_buton_pressed"]
+[connection signal="pressed" from="ColorRect/Ui/MarginContainer/VBoxContainer/ExitButton" to="." method="_on_exit_button_pressed"]

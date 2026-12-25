@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://cvabqgmkimit2"]
 
+[ext_resource type="Script" uid="uid://babrq4b3iye1r" path="res://scripts/forest.gd" id="1_di0nb"]
 [ext_resource type="PackedScene" uid="uid://c25fxvsowavg8" path="res://scenes/player.tscn" id="2_0afsd"]
 [ext_resource type="Script" uid="uid://dgqq1tf8prx5s" path="res://addons/proton_scatter/src/scatter.gd" id="2_ercsu"]
 [ext_resource type="Script" uid="uid://ba8jou0xje0c7" path="res://addons/proton_scatter/src/stack/modifier_stack.gd" id="3_j3csf"]
@@ -13,6 +14,7 @@
 [ext_resource type="Script" uid="uid://ba7ljvtfgk4cp" path="res://addons/proton_scatter/src/shapes/sphere_shape.gd" id="11_3h1w1"]
 [ext_resource type="Script" uid="uid://bqpu7no7qljay" path="res://scripts/fences.gd" id="12_j3csf"]
 [ext_resource type="Script" uid="uid://hh0spjx3yscq" path="res://scripts/snow_2.gd" id="13_dabdc"]
+[ext_resource type="PackedScene" uid="uid://biainyw78frpv" path="res://scenes/pauseMenu.tscn" id="14_cf55d"]
 
 [sub_resource type="Environment" id="Environment_k6hos"]
 background_mode = 1
@@ -22,6 +24,42 @@ ambient_light_energy = 0.2
 fog_enabled = true
 fog_light_color = Color(0.00312181, 0.0031220373, 0.05563522, 1)
 fog_density = 0.2338
+
+[sub_resource type="Resource" id="Resource_cf55d"]
+script = ExtResource("5_cf55d")
+amount = 1500
+restrict_height = true
+reference_frame = 1
+
+[sub_resource type="Resource" id="Resource_di0nb"]
+script = ExtResource("6_di0nb")
+position = Vector3(0.15, 0.15, 0.15)
+reference_frame = 2
+
+[sub_resource type="Resource" id="Resource_pyn53"]
+script = ExtResource("7_pyn53")
+offset_step = 0.2
+consecutive_step_multiplier = 0.75
+restrict_height = true
+
+[sub_resource type="Resource" id="Resource_3akcx"]
+script = ExtResource("8_uwbj1")
+ray_length = 5.0
+ray_offset = 5.0
+remove_points_on_miss = false
+
+[sub_resource type="Resource" id="Resource_3h1w1"]
+script = ExtResource("3_j3csf")
+stack = Array[ExtResource("4_dabdc")]([SubResource("Resource_cf55d"), SubResource("Resource_di0nb"), SubResource("Resource_pyn53"), SubResource("Resource_3akcx")])
+
+[sub_resource type="Resource" id="Resource_i1j6r"]
+script = ExtResource("11_3h1w1")
+radius = 250.0
+metadata/_custom_type_script = "uid://ba7ljvtfgk4cp"
+
+[sub_resource type="Resource" id="Resource_ercsu"]
+script = ExtResource("11_3h1w1")
+radius = 200.0
 
 [sub_resource type="Resource" id="Resource_qavbn"]
 script = ExtResource("5_cf55d")
@@ -50,42 +88,6 @@ remove_points_on_miss = false
 script = ExtResource("3_j3csf")
 stack = Array[ExtResource("4_dabdc")]([SubResource("Resource_qavbn"), SubResource("Resource_c2vyo"), SubResource("Resource_65srx"), SubResource("Resource_di3lw")])
 
-[sub_resource type="Resource" id="Resource_i1j6r"]
-script = ExtResource("11_3h1w1")
-radius = 250.0
-metadata/_custom_type_script = "uid://ba7ljvtfgk4cp"
-
-[sub_resource type="Resource" id="Resource_ercsu"]
-script = ExtResource("11_3h1w1")
-radius = 200.0
-
-[sub_resource type="Resource" id="Resource_j3csf"]
-script = ExtResource("5_cf55d")
-amount = 1500
-restrict_height = true
-reference_frame = 1
-
-[sub_resource type="Resource" id="Resource_dabdc"]
-script = ExtResource("6_di0nb")
-position = Vector3(0.15, 0.15, 0.15)
-reference_frame = 2
-
-[sub_resource type="Resource" id="Resource_cf55d"]
-script = ExtResource("7_pyn53")
-offset_step = 0.2
-consecutive_step_multiplier = 0.75
-restrict_height = true
-
-[sub_resource type="Resource" id="Resource_di0nb"]
-script = ExtResource("8_uwbj1")
-ray_length = 5.0
-ray_offset = 5.0
-remove_points_on_miss = false
-
-[sub_resource type="Resource" id="Resource_pyn53"]
-script = ExtResource("3_j3csf")
-stack = Array[ExtResource("4_dabdc")]([SubResource("Resource_j3csf"), SubResource("Resource_dabdc"), SubResource("Resource_cf55d"), SubResource("Resource_di0nb")])
-
 [sub_resource type="Resource" id="Resource_uwbj1"]
 script = ExtResource("11_3h1w1")
 radius = 160.0
@@ -98,6 +100,7 @@ radius = 100.0
 roughness = 0.95
 
 [node name="Forest" type="Node3D" unique_id=1090131374]
+script = ExtResource("1_di0nb")
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=628286795]
 environment = SubResource("Environment_k6hos")
@@ -107,7 +110,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 180.9627, -0.44818747, 0)
 
 [node name="ProtonScatter" type="Node3D" parent="." unique_id=1673765337]
 script = ExtResource("2_ercsu")
-modifier_stack = SubResource("Resource_8wf4g")
+modifier_stack = SubResource("Resource_3h1w1")
 Performance/use_chunks = true
 Performance/chunk_dimensions = Vector3(15, 15, 15)
 metadata/_custom_type_script = "uid://dgqq1tf8prx5s"
@@ -128,7 +131,7 @@ shape = SubResource("Resource_ercsu")
 
 [node name="ProtonScatter2" type="Node3D" parent="." unique_id=1939646588]
 script = ExtResource("2_ercsu")
-modifier_stack = SubResource("Resource_pyn53")
+modifier_stack = SubResource("Resource_8wf4g")
 Performance/use_chunks = true
 Performance/chunk_dimensions = Vector3(15, 15, 15)
 metadata/_custom_type_script = "uid://dgqq1tf8prx5s"
@@ -160,3 +163,6 @@ player_radius = 199.0
 [node name="Snow2" type="MeshInstance3D" parent="." unique_id=1528179259]
 material_override = SubResource("StandardMaterial3D_j3csf")
 script = ExtResource("13_dabdc")
+
+[node name="PauseMenu" parent="." unique_id=887255234 instance=ExtResource("14_cf55d")]
+visible = false
