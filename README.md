@@ -20,7 +20,7 @@ First of all:
 4. Snow // Of course, that what just lying. 
 5. Forest // This thing was really hard, but I used ProtonScatter, more at devlogs.
 6. Pause Menu // of course thing that need every game. or not? what you think
-7. Decorations // Some of that
+7. Decorations // Some of that. And they don't have collision. 
 8. Fences // Umm yes? I just wanted to create fence 😭
 
 ## Time scramble
