@@ -15,6 +15,11 @@
 [ext_resource type="Script" uid="uid://bqpu7no7qljay" path="res://scripts/fences.gd" id="12_j3csf"]
 [ext_resource type="Script" uid="uid://hh0spjx3yscq" path="res://scripts/snow_2.gd" id="13_dabdc"]
 [ext_resource type="PackedScene" uid="uid://biainyw78frpv" path="res://scenes/pauseMenu.tscn" id="14_cf55d"]
+[ext_resource type="PackedScene" uid="uid://15iw3s2cy6gm" path="res://assets/objects/log_large.glb" id="16_3akcx"]
+[ext_resource type="PackedScene" uid="uid://2w6spm0eej82" path="res://assets/objects/campfire_stones.glb" id="17_3h1w1"]
+[ext_resource type="PackedScene" uid="uid://duiecwjsjq7bj" path="res://assets/objects/rock_tallA.glb" id="18_qavbn"]
+[ext_resource type="PackedScene" uid="uid://djbxx3e6tq622" path="res://assets/objects/sign.glb" id="19_c2vyo"]
+[ext_resource type="PackedScene" uid="uid://cl3mdbasxvb36" path="res://assets/objects/stump_old.glb" id="20_3h1w1"]
 
 [sub_resource type="Environment" id="Environment_k6hos"]
 background_mode = 1
@@ -166,3 +171,29 @@ script = ExtResource("13_dabdc")
 
 [node name="PauseMenu" parent="." unique_id=887255234 instance=ExtResource("14_cf55d")]
 visible = false
+
+[node name="Decorations" type="Node3D" parent="." unique_id=1180323881]
+
+[node name="log_large2" parent="Decorations" unique_id=1927924945 instance=ExtResource("16_3akcx")]
+transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, -167.7584, 0, 0)
+
+[node name="campfire_stones2" parent="Decorations" unique_id=1392783041 instance=ExtResource("17_3h1w1")]
+transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, -185.43115, 0.5001049, 37.727417)
+
+[node name="rock_tallA2" parent="Decorations" unique_id=356639436 instance=ExtResource("18_qavbn")]
+transform = Transform3D(4.3797235, 0, 8.989885, 0, 10, 0, -8.989885, 0, 4.3797235, -160.2187, -9.536743e-07, 49.83779)
+
+[node name="sign2" parent="Decorations" unique_id=590436488 instance=ExtResource("19_c2vyo")]
+transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, -175.07254, 0, 82.324814)
+
+[node name="sign3" parent="Decorations" unique_id=1408670940 instance=ExtResource("19_c2vyo")]
+transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, -167.24278, 0, 95.368004)
+
+[node name="sign4" parent="Decorations" unique_id=1449425562 instance=ExtResource("19_c2vyo")]
+transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, -154.09335, 0, 118.420334)
+
+[node name="sign5" parent="Decorations" unique_id=785879868 instance=ExtResource("19_c2vyo")]
+transform = Transform3D(3.5497575, 0, -9.348755, 0, 10, 0, 9.348755, 0, 3.5497575, -115.68676, 0, 118.420334)
+
+[node name="stump_old2" parent="Decorations" unique_id=539554300 instance=ExtResource("20_3h1w1")]
+transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, -110.9059, 4.544417, 152.91751)
