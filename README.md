@@ -35,6 +35,10 @@ I think those fences was most hard part.
 
 Of Course, I will continue project on next week to create real thing. Something I hope would be interesting to play.
 
+## How to run
+
+Download binary for your os from latest release (Linux and windows), then unzip it on any folder and run binary for your os (.x86-64 for linux, .exe for windows)
+
 ## Credits
 
 In this project I used some models from Kenney.nl.  It's Nature Kit, you can find it on Kenney site. 
