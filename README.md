@@ -1,5 +1,7 @@
 # Yeeear Of Afraid
 
+<img width="2560" height="1440" alt="изображение" src="https://github.com/user-attachments/assets/f0347740-c8f0-4184-8a9d-b6ede5ecec3e" />
+
 Well, that's my first 3D game. 
 
 ## What I wanted to create
