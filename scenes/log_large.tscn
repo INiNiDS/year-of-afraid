@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://cdkjjuvufj5ea"]
+
+[ext_resource type="PackedScene" uid="uid://15iw3s2cy6gm" path="res://assets/objects/log_large.glb" id="1_7hmle"]
+
+[node name="log_large2" unique_id=1927924945 instance=ExtResource("1_7hmle")]
