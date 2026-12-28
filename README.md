@@ -25,6 +25,8 @@ First of all:
 7. Decorations // Some of that. And they don't have collision. 
 8. Fences // Umm yes? I just wanted to create fence 😭
 
+And now you can investigate that forest, and that fences, and that decorations... Go check it)
+
 ## Time scramble
 
 10 hours not really much. And I tried to create all I can.  And... I just wanted to create fence 😭. There is so many commits about fences... Bigger, smaller, radius, fixes, don't know etc.
@@ -37,7 +39,13 @@ Of Course, I will continue project on next week to create real thing. Something 
 
 ## How to run
 
-Download binary for your os from latest release (Linux and windows), then unzip it on any folder and run binary for your os (.x86-64 for linux, .exe for windows)
+Download binary for your os from latest release (Linux and windows), then unzip it on any folder and run binary for your os (.x86-64 for linux, .exe for windows).
+
+## How I made it
+Using Godot. And then: test, change, test, change....
+
+## Controls
+WASD to move, mouse to look, Esc to pause
 
 ## Credits
 
