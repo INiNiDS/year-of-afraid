@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://cadu4jte0cnfg"]
 
+[ext_resource type="Script" uid="uid://v650q2td0fcf" path="res://scripts/monster.gd" id="1_1cbnp"]
 [ext_resource type="PackedScene" uid="uid://th4tokhu86nv" path="res://assets/objects/Imp.glb" id="2_1cbnp"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_uwnm8"]
@@ -973,6 +974,7 @@ _data = {
 }
 
 [node name="Monster" type="CharacterBody3D" unique_id=1134324930]
+script = ExtResource("1_1cbnp")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1724213879]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.83947754, 0)
@@ -980,54 +982,18 @@ shape = SubResource("CapsuleShape3D_uwnm8")
 
 [node name="Imp2" parent="." unique_id=965860286 instance=ExtResource("2_1cbnp")]
 
-[node name="GeneralSkeleton" parent="Imp2/Armature" parent_id_path=PackedInt32Array(965860286, 661906257) index="0" unique_id=1527860982]
-bones/2/rotation = Quaternion(0.17724028, 0.04269064, 0.022616807, 0.9829812)
-bones/3/rotation = Quaternion(0.061625566, 0.014238955, 0.0014135704, 0.9979968)
-bones/4/rotation = Quaternion(0.0616595, 0.014072446, 0.0014491709, 0.997997)
-bones/5/rotation = Quaternion(0.02488837, -0.020495268, 0.029717524, 0.9990383)
-bones/7/rotation = Quaternion(0.5231815, 0.47294402, 0.5236051, -0.47795704)
-bones/8/rotation = Quaternion(0.105473995, 0.9060992, -0.40649173, -0.051225774)
-bones/9/rotation = Quaternion(0.642586, -0.30027825, 0.63767934, 0.3004685)
-bones/10/rotation = Quaternion(-0.1024659, 0.8289964, -0.20442756, 0.5103677)
-bones/11/rotation = Quaternion(0.72671413, 0.039688285, -0.13613436, 0.672145)
-bones/12/rotation = Quaternion(0.7467111, 0.04450282, -0.13614784, 0.64954287)
-bones/13/rotation = Quaternion(0.4111639, 0.024420049, -0.075104974, 0.90813386)
-bones/15/rotation = Quaternion(0.7281855, -0.005724344, -0.09388293, 0.67889553)
-bones/16/rotation = Quaternion(0.7468843, -0.04797108, -0.13690376, 0.6489377)
-bones/17/rotation = Quaternion(0.41049227, -0.02676211, -0.07307991, 0.9085368)
-bones/19/rotation = Quaternion(0.71712184, -0.041538898, -0.058915965, 0.69320977)
-bones/20/rotation = Quaternion(0.73877436, -0.118907124, -0.14013723, 0.6484098)
-bones/21/rotation = Quaternion(0.40594637, -0.065151475, -0.07412287, 0.908553)
-bones/23/rotation = Quaternion(-0.1179764, 0.85722077, 0.16068725, 0.4747987)
-bones/24/rotation = Quaternion(0.5146403, 0.12458486, 0.15883471, 0.8333039)
-bones/25/rotation = Quaternion(0.25039414, 0.04325028, 0.061122783, 0.9652442)
-bones/27/rotation = Quaternion(0.5220106, -0.47749013, -0.49699324, -0.50249964)
-bones/28/rotation = Quaternion(-0.52080214, 0.784608, -0.32105863, 0.100382924)
-bones/29/rotation = Quaternion(0.5691302, 0.4242485, -0.56211555, 0.4244176)
-bones/30/rotation = Quaternion(-0.17003515, -0.88294804, -0.014019342, 0.43737215)
-bones/31/rotation = Quaternion(0.754689, -0.041215304, 0.14199792, 0.63920456)
-bones/32/rotation = Quaternion(0.76835155, -0.045812365, 0.14103603, 0.62261224)
-bones/33/rotation = Quaternion(0.4265744, -0.02534626, 0.0784347, 0.9006885)
-bones/35/rotation = Quaternion(0.7562705, 0.0059534525, 0.10180999, 0.64626163)
-bones/36/rotation = Quaternion(0.76842165, 0.04933743, 0.1417319, 0.62209827)
-bones/37/rotation = Quaternion(0.42590398, 0.027755171, 0.07642153, 0.90110785)
-bones/39/rotation = Quaternion(0.74553627, 0.04309373, 0.06847387, 0.66153616)
-bones/40/rotation = Quaternion(0.7601486, 0.12230894, 0.1449922, 0.62144357)
-bones/41/rotation = Quaternion(0.42119044, 0.067569695, 0.077507116, 0.9011247)
-bones/43/rotation = Quaternion(-0.13341708, -0.8593278, -0.30444863, 0.38867322)
-bones/44/rotation = Quaternion(0.24450655, -0.3791619, -0.29401436, 0.8426201)
-bones/45/rotation = Quaternion(0.1253392, -0.17201598, -0.144495, 0.9663446)
-bones/47/rotation = Quaternion(0.09387913, 0.20566979, 0.95336777, -0.19994195)
-bones/48/rotation = Quaternion(-0.0442592, 0.91671747, -0.38938066, -0.077801086)
-bones/49/rotation = Quaternion(-0.16610698, 0.5888752, -0.7833163, 0.10977341)
-bones/51/rotation = Quaternion(-0.0057264823, 0.25207746, 0.9672013, 0.030753857)
-bones/52/rotation = Quaternion(0.03434625, 0.87806654, -0.47110617, 0.07667283)
-bones/53/rotation = Quaternion(0.062515624, 0.5595414, -0.82434297, -0.058854826)
-
 [node name="AnimationPlayer" type="AnimationPlayer" parent="Imp2" unique_id=1648587941]
 libraries/ = SubResource("AnimationLibrary_c47ug")
 "libraries/Silly Dancing" = SubResource("AnimationLibrary_jlss8")
 "libraries/Sitting Clap" = SubResource("AnimationLibrary_gdl1p")
 "libraries/Unarmed Walk Forward" = SubResource("AnimationLibrary_1cbnp")
+
+[node name="OmniLight3D" type="OmniLight3D" parent="." unique_id=1037446948]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8954851, 0)
+light_energy = 5.687
+omni_range = 0.605
+
+[node name="RayCast3D" type="RayCast3D" parent="." unique_id=829324984]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.06941718, 1.4331348, 0)
 
 [editable path="Imp2"]

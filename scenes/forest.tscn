@@ -23,6 +23,7 @@
 [ext_resource type="PackedScene" uid="uid://lq7jwi2howm6" path="res://assets/objects/bed_floor.glb" id="21_qavbn"]
 [ext_resource type="PackedScene" uid="uid://38dkicqu5gmw" path="res://assets/objects/log_stackLarge.glb" id="22_c2vyo"]
 [ext_resource type="PackedScene" uid="uid://clmw43snepxm2" path="res://assets/objects/fence_simple.glb" id="23_65srx"]
+[ext_resource type="PackedScene" uid="uid://cadu4jte0cnfg" path="res://scenes/monster.tscn" id="24_di3lw"]
 
 [sub_resource type="Environment" id="Environment_k6hos"]
 background_mode = 1
@@ -288,3 +289,6 @@ transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 175.14975, 0, 45.42776)
 
 [node name="fence2" parent="Decorations/Fences" unique_id=1318617290 instance=ExtResource("23_65srx")]
 transform = Transform3D(-9.999999, 0, 0.0025352638, 0, 10, 0, -0.0025352638, 0, -9.999999, -175.13821, 0, -45.472164)
+
+[node name="Monster" parent="." unique_id=1134324930 instance=ExtResource("24_di3lw")]
+transform = Transform3D(-4.9998755, 0, -0.03523245, 0, 5, 0, 0.03523245, 0, -4.9998755, 180.01852, 0, 10.324534)
