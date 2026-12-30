@@ -488,8 +488,8 @@ offset_bottom = 40.0
 
 [node name="MarginContainer" type="MarginContainer" parent="CanvasLayer/Ui" unique_id=1877939513]
 layout_mode = 0
-offset_right = 40.0
-offset_bottom = 40.0
+offset_right = 1918.0
+offset_bottom = 1083.0
 
 [node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/Ui/MarginContainer" unique_id=538448294]
 layout_mode = 2
@@ -497,7 +497,7 @@ layout_mode = 2
 [node name="Label" type="Label" parent="CanvasLayer/Ui/MarginContainer/VBoxContainer" unique_id=484411235]
 layout_mode = 2
 theme_override_fonts/font = ExtResource("4_mhnvy")
-theme_override_font_sizes/font_size = 48
+theme_override_font_sizes/font_size = 128
 text = "YEAR OF AFRAID"
 
 [node name="Control" type="Control" parent="CanvasLayer/Ui/MarginContainer/VBoxContainer" unique_id=870570198]
@@ -508,7 +508,7 @@ layout_mode = 2
 [node name="PlayButon" type="Button" parent="CanvasLayer/Ui/MarginContainer/VBoxContainer" unique_id=101299873]
 layout_mode = 2
 theme_override_fonts/font = ExtResource("4_mhnvy")
-theme_override_font_sizes/font_size = 32
+theme_override_font_sizes/font_size = 64
 theme_override_styles/normal = SubResource("StyleBoxFlat_mhnvy")
 text = "Play"
 alignment = 0
@@ -516,7 +516,7 @@ alignment = 0
 [node name="ExitButton" type="Button" parent="CanvasLayer/Ui/MarginContainer/VBoxContainer" unique_id=742679627]
 layout_mode = 2
 theme_override_fonts/font = ExtResource("4_mhnvy")
-theme_override_font_sizes/font_size = 32
+theme_override_font_sizes/font_size = 64
 theme_override_styles/normal = SubResource("StyleBoxFlat_mhnvy")
 text = "Exit
 "
