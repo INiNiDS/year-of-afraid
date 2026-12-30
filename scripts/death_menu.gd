@@ -14,6 +14,7 @@ const HINT: Array[String] = [
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
+	Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
 	hint_label.set_text("- " + HINT.pick_random())
 
 
