@@ -25,11 +25,14 @@
 [ext_resource type="PackedScene" uid="uid://clmw43snepxm2" path="res://assets/objects/fence_simple.glb" id="23_65srx"]
 [ext_resource type="PackedScene" uid="uid://cadu4jte0cnfg" path="res://scenes/monster.tscn" id="24_di3lw"]
 
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_j3csf"]
+roughness = 0.95
+
 [sub_resource type="Environment" id="Environment_k6hos"]
-background_mode = 1
+background_mode = 2
 background_color = Color(0.019607844, 0.03137255, 0.0627451, 1)
 ambient_light_color = Color(0.019607844, 0.03137255, 0.0627451, 1)
-ambient_light_energy = 0.2
+ambient_light_energy = 1.02
 fog_enabled = true
 fog_light_color = Color(0.00312181, 0.0031220373, 0.05563522, 1)
 fog_density = 0.2338
@@ -63,7 +66,7 @@ stack = Array[ExtResource("4_dabdc")]([SubResource("Resource_di3lw"), SubResourc
 
 [sub_resource type="Resource" id="Resource_i1j6r"]
 script = ExtResource("11_3h1w1")
-radius = 250.0
+radius = 300.0
 metadata/_custom_type_script = "uid://ba7ljvtfgk4cp"
 
 [sub_resource type="Resource" id="Resource_ercsu"]
@@ -103,13 +106,18 @@ radius = 160.0
 
 [sub_resource type="Resource" id="Resource_g34gq"]
 script = ExtResource("11_3h1w1")
-radius = 100.0
+radius = 82.038605
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_j3csf"]
-roughness = 0.95
+[sub_resource type="BoxShape3D" id="BoxShape3D_k6hos"]
+size = Vector3(40.420776, 1975.7866, 11.361389)
 
 [node name="Forest" type="Node3D" unique_id=1090131374]
 script = ExtResource("1_di0nb")
+
+[node name="Snow2" type="MeshInstance3D" parent="." unique_id=1528179259]
+material_override = SubResource("StandardMaterial3D_j3csf")
+script = ExtResource("13_dabdc")
+map_size = 500.0
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=628286795]
 environment = SubResource("Environment_k6hos")
@@ -168,10 +176,6 @@ player_radius = 165.0
 [node name="Fences4" type="Node3D" parent="." unique_id=1126654065]
 script = ExtResource("12_j3csf")
 player_radius = 199.0
-
-[node name="Snow2" type="MeshInstance3D" parent="." unique_id=1528179259]
-material_override = SubResource("StandardMaterial3D_j3csf")
-script = ExtResource("13_dabdc")
 
 [node name="PauseMenu" parent="." unique_id=887255234 instance=ExtResource("14_cf55d")]
 visible = false
@@ -292,3 +296,34 @@ transform = Transform3D(-9.999999, 0, 0.0025352638, 0, 10, 0, -0.0025352638, 0, 
 
 [node name="Monster" parent="." unique_id=1134324930 instance=ExtResource("24_di3lw")]
 transform = Transform3D(-2.9999254, 0, -0.02113966, 0, 3, 0, 0.02113966, 0, -2.9999254, 174.52698, 0, 54.074997)
+
+[node name="Zones" type="Node3D" parent="." unique_id=452731906]
+
+[node name="Zone1" type="Area3D" parent="Zones" unique_id=544642236]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Zones/Zone1" unique_id=1397585016]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 179.57591, 2.3618774, 2.8721313)
+shape = SubResource("BoxShape3D_k6hos")
+
+[node name="Zone2" type="Area3D" parent="Zones" unique_id=568682070]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Zones/Zone2" unique_id=669076067]
+transform = Transform3D(0.004044597, 0, 0.99999183, 0, 1, 0, -0.99999183, 0, 0.004044597, -0.3338127, 2.3618774, -177.30647)
+shape = SubResource("BoxShape3D_k6hos")
+
+[node name="Zone3" type="Area3D" parent="Zones" unique_id=1753188600]
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Zones/Zone3" unique_id=1001783513]
+transform = Transform3D(-0.99997914, 0, 0.006467806, 0, 1, 0, -0.006467806, 0, -0.99997914, -182.58382, 2.3618774, -2.7296958)
+shape = SubResource("BoxShape3D_k6hos")
+
+[node name="Zone4" type="Area3D" parent="Zones" unique_id=981912173]
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="Zones/Zone4" unique_id=1666858488]
+transform = Transform3D(0.0101178475, 0, -0.99994886, 0, 1, 0, 0.99994886, 0, 0.0101178475, 4.8618774, 949.1441, 182.96907)
+shape = SubResource("BoxShape3D_k6hos")
+
+[connection signal="body_entered" from="Zones/Zone1" to="." method="_on_zone_1_body_entered"]
+[connection signal="body_entered" from="Zones/Zone2" to="." method="_on_zone_2_body_entered"]
+[connection signal="body_entered" from="Zones/Zone3" to="." method="_on_zone_3_body_entered"]
+[connection signal="body_entered" from="Zones/Zone4" to="." method="_on_zone_4_body_entered"]

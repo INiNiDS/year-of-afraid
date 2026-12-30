@@ -71,3 +71,31 @@ func _input(event: InputEvent) -> void:
 			Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
 		else:
 			Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
+
+
+
+func _on_zone_4_body_entered(body: Node3D) -> void:
+	if body.name == "Player":
+		print("Player in zone 4")
+	else:
+		print("Something else in zone 4")
+
+
+func _on_zone_3_body_entered(body: Node3D) -> void:
+	if body.name == "Player":
+		print("Player in zone 3")
+	else:
+		print("Something else in zone 3")
+
+
+func _on_zone_2_body_entered(body: Node3D) -> void:
+	if body.name == "Player":
+		print("Player in zone 2")
+	else:
+		print("Something else in zone 2")
+
+func _on_zone_1_body_entered(body: Node3D) -> void:
+	if body.name == "Player":
+		print("Player in zone 1")
+	else:
+		print("Something else in zone 1")

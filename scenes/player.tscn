@@ -52,10 +52,11 @@ transform = Transform3D(-1.9926503, 0, -0.1713037, 0, 2, 0, 0.1713037, 0, -1.992
 [node name="FlashLight" type="Node3D" parent="Head/Camera3D" unique_id=1435763420]
 
 [node name="SpotLight3D" type="SpotLight3D" parent="Head" unique_id=1201665032]
-light_energy = 3.0
+light_energy = 7.115
 shadow_enabled = true
-spot_range = 180.0
-spot_angle = 32.0
+spot_range = 44.675
+spot_angle = 43.31
+spot_angle_attenuation = 1.464086
 
 [node name="GPUParticles3D" type="GPUParticles3D" parent="." unique_id=1895341212]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 9.910431, 0)
@@ -65,3 +66,5 @@ visibility_aabb = AABB(0, -30, -20, 30, 30, 30)
 local_coords = true
 process_material = SubResource("ParticleProcessMaterial_3vyb7")
 draw_pass_1 = SubResource("QuadMesh_3vyb7")
+
+[node name="OmniLight3D" type="OmniLight3D" parent="." unique_id=1194390247]
