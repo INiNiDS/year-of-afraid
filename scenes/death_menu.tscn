@@ -1,0 +1,72 @@
+[gd_scene format=3 uid="uid://d4bdfwbdxsbxs"]
+
+[ext_resource type="Script" uid="uid://dkshsqlb8b8hc" path="res://scripts/death_menu.gd" id="1_gm7js"]
+[ext_resource type="FontFile" uid="uid://ckl61c6m5m301" path="res://assets/font/PlaypenSans-VariableFont_wght.ttf" id="2_ox6ks"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_vqs20"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[node name="DeathMenu" type="Node2D" unique_id=2064682884]
+script = ExtResource("1_gm7js")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1063118206]
+offset_right = 1918.0
+offset_bottom = 1081.0
+color = Color(0, 0, 0, 0.49019608)
+
+[node name="Ui" type="Control" parent="ColorRect" unique_id=1975580681]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="MarginContainer" type="MarginContainer" parent="ColorRect/Ui" unique_id=1113473973]
+layout_mode = 0
+offset_right = 1922.0
+offset_bottom = 1089.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="ColorRect/Ui/MarginContainer" unique_id=520907817]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="ColorRect/Ui/MarginContainer/VBoxContainer" unique_id=2046216178]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_ox6ks")
+theme_override_font_sizes/font_size = 128
+text = "You dead :("
+
+[node name="Control" type="Control" parent="ColorRect/Ui/MarginContainer/VBoxContainer" unique_id=606619868]
+custom_minimum_size = Vector2(0, 30)
+custom_maximum_size = Vector2(-1, 30)
+layout_mode = 2
+
+[node name="RestartButon" type="Button" parent="ColorRect/Ui/MarginContainer/VBoxContainer" unique_id=1611472886]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_ox6ks")
+theme_override_font_sizes/font_size = 64
+theme_override_styles/normal = SubResource("StyleBoxFlat_vqs20")
+text = "Resume
+"
+alignment = 0
+
+[node name="ExitButton" type="Button" parent="ColorRect/Ui/MarginContainer/VBoxContainer" unique_id=1475960532]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_ox6ks")
+theme_override_font_sizes/font_size = 64
+theme_override_styles/normal = SubResource("StyleBoxFlat_vqs20")
+text = "Main Menu
+"
+alignment = 0
+
+[node name="Label2" type="Label" parent="ColorRect/Ui/MarginContainer/VBoxContainer" unique_id=766205468]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_ox6ks")
+theme_override_font_sizes/font_size = 32
+text = "Hint:"
+
+[node name="Label3" type="Label" parent="ColorRect/Ui/MarginContainer/VBoxContainer" unique_id=717894018]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_ox6ks")
+theme_override_font_sizes/font_size = 32
+text = "- You dead :("
+
+[connection signal="pressed" from="ColorRect/Ui/MarginContainer/VBoxContainer/RestartButon" to="." method="_on_restart_buton_pressed"]
+[connection signal="pressed" from="ColorRect/Ui/MarginContainer/VBoxContainer/ExitButton" to="." method="_on_exit_button_pressed"]

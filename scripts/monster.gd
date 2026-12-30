@@ -32,4 +32,4 @@ func _physics_process(delta: float) -> void:
 
 func _on_kill_zone_body_entered(body: Node3D) -> void:
 	if body.name == "Player":
-		get_tree().reload_current_scene()
+		get_tree().change_scene_to_file("res://scenes/death_menu.tscn")
