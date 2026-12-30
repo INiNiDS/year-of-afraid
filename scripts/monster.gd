@@ -29,3 +29,7 @@ func _physics_process(delta: float) -> void:
 		velocity += get_gravity() * delta
 	
 	move_and_slide()
+
+func _on_kill_zone_body_entered(body: Node3D) -> void:
+	if body.name == "Player":
+		get_tree().reload_current_scene()
