@@ -180,113 +180,6 @@ player_radius = 179.0
 [node name="PauseMenu" parent="." unique_id=887255234 instance=ExtResource("14_cf55d")]
 visible = false
 
-[node name="Decorations" type="Node3D" parent="." unique_id=1955207480]
-script = ExtResource("16_8wf4g")
-
-[node name="LogLarge" type="Node3D" parent="Decorations" unique_id=717460759]
-
-[node name="log1" parent="Decorations/LogLarge" unique_id=1927924945 instance=ExtResource("16_3akcx")]
-transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, -165.10336, 0, 0)
-
-[node name="log2" parent="Decorations/LogLarge" unique_id=1040654377 instance=ExtResource("16_3akcx")]
-transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 132.37518, 0, 113.30689)
-
-[node name="log3" parent="Decorations/LogLarge" unique_id=789849172 instance=ExtResource("16_3akcx")]
-transform = Transform3D(-10, 0, -8.742278e-07, 0, 10, 0, 8.742278e-07, 0, -10, 165.10336, 0, -1.4433795e-05)
-
-[node name="log4" parent="Decorations/LogLarge" unique_id=152568587 instance=ExtResource("16_3akcx")]
-transform = Transform3D(-10, 0, -8.742278e-07, 0, 10, 0, 8.742278e-07, 0, -10, -132.3752, 0, -113.306885)
-
-[node name="Campfire" type="Node3D" parent="Decorations" unique_id=52364290]
-
-[node name="campfire1" parent="Decorations/Campfire" unique_id=1392783041 instance=ExtResource("17_3h1w1")]
-transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, -170.20497, 0.5001049, 34.62953)
-
-[node name="campfire2" parent="Decorations/Campfire" unique_id=1864491888 instance=ExtResource("17_3h1w1")]
-transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 72.721085, 0.5001049, 149.53072)
-
-[node name="campfire3" parent="Decorations/Campfire" unique_id=1985219613 instance=ExtResource("17_3h1w1")]
-transform = Transform3D(-10, 0, -8.742278e-07, 0, 10, 0, 8.742278e-07, 0, -10, 170.20497, 0.5001049, -34.629547)
-
-[node name="campfire4" parent="Decorations/Campfire" unique_id=1429470217 instance=ExtResource("17_3h1w1")]
-transform = Transform3D(-10, 0, -8.742278e-07, 0, 10, 0, 8.742278e-07, 0, -10, -72.7211, 0.5001049, -149.53072)
-
-[node name="RockTall" type="Node3D" parent="Decorations" unique_id=687111876]
-
-[node name="rock1" parent="Decorations/RockTall" unique_id=356639436 instance=ExtResource("18_qavbn")]
-transform = Transform3D(4.3797235, 0, 8.989885, 0, 10, 0, -8.989885, 0, 4.3797235, -157.66478, -9.536743e-07, 49.04336)
-
-[node name="rock2" parent="Decorations/RockTall" unique_id=787046353 instance=ExtResource("18_qavbn")]
-transform = Transform3D(4.3797235, 0, 8.989885, 0, 10, 0, -8.989885, 0, 4.3797235, 39.57858, -9.536743e-07, 169.14705)
-
-[node name="rock3" parent="Decorations/RockTall" unique_id=763725319 instance=ExtResource("18_qavbn")]
-transform = Transform3D(-4.3797226, 0, -8.989885, 0, 10, 0, 8.989885, 0, -4.3797226, 157.66478, -9.536743e-07, -49.04338)
-
-[node name="rock4" parent="Decorations/RockTall" unique_id=449568641 instance=ExtResource("18_qavbn")]
-transform = Transform3D(-4.3797226, 0, -8.989885, 0, 10, 0, 8.989885, 0, -4.3797226, -39.57859, -9.536743e-07, -169.14703)
-
-[node name="Sign" type="Node3D" parent="Decorations" unique_id=38138591]
-
-[node name="sign1" parent="Decorations/Sign" unique_id=590436488 instance=ExtResource("19_c2vyo")]
-transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, -158.7134, 0, 74.63221)
-
-[node name="sign2" parent="Decorations/Sign" unique_id=1408670940 instance=ExtResource("19_c2vyo")]
-transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, -152.02863, 0, 86.69232)
-
-[node name="sign3" parent="Decorations/Sign" unique_id=1449425562 instance=ExtResource("19_c2vyo")]
-transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, -139.34203, 0, 107.08398)
-
-[node name="sign4" parent="Decorations/Sign" unique_id=785879868 instance=ExtResource("19_c2vyo")]
-transform = Transform3D(3.5497575, 0, -9.348755, 0, 10, 0, 9.348755, 0, 3.5497575, -114.75736, 0, 117.46898)
-
-[node name="sign5" parent="Decorations/Sign" unique_id=1912408961 instance=ExtResource("19_c2vyo")]
-transform = Transform3D(-9.999999, 0, 0.0025352638, 0, 10, 0, -0.0025352638, 0, -9.999999, 158.7323, 0, -74.591965)
-
-[node name="sign6" parent="Decorations/Sign" unique_id=1452788134 instance=ExtResource("19_c2vyo")]
-transform = Transform3D(-9.999999, 0, 0.0025352638, 0, 10, 0, -0.0025352638, 0, -9.999999, 152.05058, 0, -86.65377)
-
-[node name="sign7" parent="Decorations/Sign" unique_id=873840652 instance=ExtResource("19_c2vyo")]
-transform = Transform3D(-9.999999, 0, 0.0025352638, 0, 10, 0, -0.0025352638, 0, -9.999999, 139.36917, 0, -107.04864)
-
-[node name="sign8" parent="Decorations/Sign" unique_id=1562096663 instance=ExtResource("19_c2vyo")]
-transform = Transform3D(-3.5473871, 0, 9.349654, 0, 10, 0, -9.349654, 0, -3.5473871, 114.78714, 0, -117.43988)
-
-[node name="Stump" type="Node3D" parent="Decorations" unique_id=986973279]
-
-[node name="stump1" parent="Decorations/Stump" unique_id=539554300 instance=ExtResource("20_3h1w1")]
-transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, -101.899025, -0.16358614, 140.4988)
-
-[node name="stump2" parent="Decorations/Stump" unique_id=1694347069 instance=ExtResource("20_3h1w1")]
-transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, -66.153885, -0.16358614, 150.9231)
-
-[node name="stump3" parent="Decorations/Stump" unique_id=825680882 instance=ExtResource("20_3h1w1")]
-transform = Transform3D(15, 0, 0, 0, 15, 0, 0, 0, 15, -15.061303, 1.3701057, 174.07568)
-
-[node name="stump4" parent="Decorations/Stump" unique_id=281278652 instance=ExtResource("20_3h1w1")]
-transform = Transform3D(-9.999999, 0, 0.0025352638, 0, 10, 0, -0.0025352638, 0, -9.999999, 101.93463, -0.16358614, -140.47295)
-
-[node name="stump5" parent="Decorations/Stump" unique_id=1494562223 instance=ExtResource("20_3h1w1")]
-transform = Transform3D(-9.999999, 0, 0.0025352638, 0, 10, 0, -0.0025352638, 0, -9.999999, 66.19214, -0.16358614, -150.90631)
-
-[node name="stump6" parent="Decorations/Stump" unique_id=1687836513 instance=ExtResource("20_3h1w1")]
-transform = Transform3D(-14.999999, 0, 0.0038028955, 0, 15, 0, -0.0038028955, 0, -14.999999, 15.1054325, 1.3701057, -174.07185)
-
-[node name="Bed" type="Node3D" parent="Decorations" unique_id=219809391]
-
-[node name="bed1" parent="Decorations/Bed" unique_id=1650717093 instance=ExtResource("21_qavbn")]
-transform = Transform3D(4.5818577, 0, 8.888565, 0, 10, 0, -8.888565, 0, 4.5818577, 10.347331, 0, 164.22258)
-
-[node name="bed2" parent="Decorations/Bed" unique_id=190454332 instance=ExtResource("21_qavbn")]
-transform = Transform3D(-4.5841107, 0, -8.887403, 0, 10, 0, 8.887403, 0, -4.5841107, -10.305696, 0, -164.22519)
-
-[node name="LogStack" type="Node3D" parent="Decorations" unique_id=1535147431]
-
-[node name="log1" parent="Decorations/LogStack" unique_id=761551641 instance=ExtResource("22_c2vyo")]
-transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 150.57541, 0, 68.58163)
-
-[node name="log2" parent="Decorations/LogStack" unique_id=1412570658 instance=ExtResource("22_c2vyo")]
-transform = Transform3D(-9.999999, 0, 0.0025352638, 0, 10, 0, -0.0025352638, 0, -9.999999, -150.55801, 0, -68.619804)
-
 [node name="Monster" parent="." unique_id=1134324930 instance=ExtResource("24_di3lw")]
 transform = Transform3D(2.6300294, 0, -1.4432403, 0, 3.0000005, 0, 1.4432403, 0, 2.6300294, 161.04567, 0, 54.074997)
 
@@ -315,6 +208,117 @@ shape = SubResource("BoxShape3D_k6hos")
 [node name="CollisionShape3D3" type="CollisionShape3D" parent="Zones/Zone4" unique_id=1666858488]
 transform = Transform3D(0.0101178475, 0, -0.99994886, 0, 1, 0, 0.99994886, 0, 0.0101178475, 4.8618774, 949.1441, 182.96907)
 shape = SubResource("BoxShape3D_k6hos")
+
+[node name="Stages" type="Node3D" parent="." unique_id=154847677]
+
+[node name="Stage1" type="Node3D" parent="Stages" unique_id=405528404]
+
+[node name="Decorations" type="Node3D" parent="Stages/Stage1" unique_id=1952452909]
+script = ExtResource("16_8wf4g")
+
+[node name="LogLarge" type="Node3D" parent="Stages/Stage1/Decorations" unique_id=1551369284]
+
+[node name="log1" parent="Stages/Stage1/Decorations/LogLarge" unique_id=1870249483 instance=ExtResource("16_3akcx")]
+transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, -165.10336, 0, 0)
+
+[node name="log2" parent="Stages/Stage1/Decorations/LogLarge" unique_id=1253745772 instance=ExtResource("16_3akcx")]
+transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 132.37518, 0, 113.30689)
+
+[node name="log3" parent="Stages/Stage1/Decorations/LogLarge" unique_id=404040899 instance=ExtResource("16_3akcx")]
+transform = Transform3D(-10, 0, -8.742278e-07, 0, 10, 0, 8.742278e-07, 0, -10, 165.10336, 0, -1.4433795e-05)
+
+[node name="log4" parent="Stages/Stage1/Decorations/LogLarge" unique_id=442642823 instance=ExtResource("16_3akcx")]
+transform = Transform3D(-10, 0, -8.742278e-07, 0, 10, 0, 8.742278e-07, 0, -10, -132.3752, 0, -113.306885)
+
+[node name="Campfire" type="Node3D" parent="Stages/Stage1/Decorations" unique_id=1556029406]
+
+[node name="campfire1" parent="Stages/Stage1/Decorations/Campfire" unique_id=1292293012 instance=ExtResource("17_3h1w1")]
+transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, -170.20497, 0.5001049, 34.62953)
+
+[node name="campfire2" parent="Stages/Stage1/Decorations/Campfire" unique_id=410718583 instance=ExtResource("17_3h1w1")]
+transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 72.721085, 0.5001049, 149.53072)
+
+[node name="campfire3" parent="Stages/Stage1/Decorations/Campfire" unique_id=1823438959 instance=ExtResource("17_3h1w1")]
+transform = Transform3D(-10, 0, -8.742278e-07, 0, 10, 0, 8.742278e-07, 0, -10, 170.20497, 0.5001049, -34.629547)
+
+[node name="campfire4" parent="Stages/Stage1/Decorations/Campfire" unique_id=965323430 instance=ExtResource("17_3h1w1")]
+transform = Transform3D(-10, 0, -8.742278e-07, 0, 10, 0, 8.742278e-07, 0, -10, -72.7211, 0.5001049, -149.53072)
+
+[node name="RockTall" type="Node3D" parent="Stages/Stage1/Decorations" unique_id=1778228838]
+
+[node name="rock1" parent="Stages/Stage1/Decorations/RockTall" unique_id=808290403 instance=ExtResource("18_qavbn")]
+transform = Transform3D(4.3797235, 0, 8.989885, 0, 10, 0, -8.989885, 0, 4.3797235, -157.66478, -9.536743e-07, 49.04336)
+
+[node name="rock2" parent="Stages/Stage1/Decorations/RockTall" unique_id=363877997 instance=ExtResource("18_qavbn")]
+transform = Transform3D(4.3797235, 0, 8.989885, 0, 10, 0, -8.989885, 0, 4.3797235, 39.57858, -9.536743e-07, 169.14705)
+
+[node name="rock3" parent="Stages/Stage1/Decorations/RockTall" unique_id=709720277 instance=ExtResource("18_qavbn")]
+transform = Transform3D(-4.3797226, 0, -8.989885, 0, 10, 0, 8.989885, 0, -4.3797226, 157.66478, -9.536743e-07, -49.04338)
+
+[node name="rock4" parent="Stages/Stage1/Decorations/RockTall" unique_id=939250440 instance=ExtResource("18_qavbn")]
+transform = Transform3D(-4.3797226, 0, -8.989885, 0, 10, 0, 8.989885, 0, -4.3797226, -39.57859, -9.536743e-07, -169.14703)
+
+[node name="Sign" type="Node3D" parent="Stages/Stage1/Decorations" unique_id=1476201257]
+
+[node name="sign1" parent="Stages/Stage1/Decorations/Sign" unique_id=1387621467 instance=ExtResource("19_c2vyo")]
+transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, -158.7134, 0, 74.63221)
+
+[node name="sign2" parent="Stages/Stage1/Decorations/Sign" unique_id=992015982 instance=ExtResource("19_c2vyo")]
+transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, -152.02863, 0, 86.69232)
+
+[node name="sign3" parent="Stages/Stage1/Decorations/Sign" unique_id=2025512050 instance=ExtResource("19_c2vyo")]
+transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, -139.34203, 0, 107.08398)
+
+[node name="sign4" parent="Stages/Stage1/Decorations/Sign" unique_id=571220796 instance=ExtResource("19_c2vyo")]
+transform = Transform3D(3.5497575, 0, -9.348755, 0, 10, 0, 9.348755, 0, 3.5497575, -114.75736, 0, 117.46898)
+
+[node name="sign5" parent="Stages/Stage1/Decorations/Sign" unique_id=1887194026 instance=ExtResource("19_c2vyo")]
+transform = Transform3D(-9.999999, 0, 0.0025352638, 0, 10, 0, -0.0025352638, 0, -9.999999, 158.7323, 0, -74.591965)
+
+[node name="sign6" parent="Stages/Stage1/Decorations/Sign" unique_id=1050926047 instance=ExtResource("19_c2vyo")]
+transform = Transform3D(-9.999999, 0, 0.0025352638, 0, 10, 0, -0.0025352638, 0, -9.999999, 152.05058, 0, -86.65377)
+
+[node name="sign7" parent="Stages/Stage1/Decorations/Sign" unique_id=583088354 instance=ExtResource("19_c2vyo")]
+transform = Transform3D(-9.999999, 0, 0.0025352638, 0, 10, 0, -0.0025352638, 0, -9.999999, 139.36917, 0, -107.04864)
+
+[node name="sign8" parent="Stages/Stage1/Decorations/Sign" unique_id=65413471 instance=ExtResource("19_c2vyo")]
+transform = Transform3D(-3.5473871, 0, 9.349654, 0, 10, 0, -9.349654, 0, -3.5473871, 114.78714, 0, -117.43988)
+
+[node name="Stump" type="Node3D" parent="Stages/Stage1/Decorations" unique_id=478043814]
+
+[node name="stump1" parent="Stages/Stage1/Decorations/Stump" unique_id=671277690 instance=ExtResource("20_3h1w1")]
+transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, -101.899025, -0.16358614, 140.4988)
+
+[node name="stump2" parent="Stages/Stage1/Decorations/Stump" unique_id=1705750549 instance=ExtResource("20_3h1w1")]
+transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, -66.153885, -0.16358614, 150.9231)
+
+[node name="stump3" parent="Stages/Stage1/Decorations/Stump" unique_id=652029672 instance=ExtResource("20_3h1w1")]
+transform = Transform3D(15, 0, 0, 0, 15, 0, 0, 0, 15, -15.061303, 1.3701057, 174.07568)
+
+[node name="stump4" parent="Stages/Stage1/Decorations/Stump" unique_id=1341934031 instance=ExtResource("20_3h1w1")]
+transform = Transform3D(-9.999999, 0, 0.0025352638, 0, 10, 0, -0.0025352638, 0, -9.999999, 101.93463, -0.16358614, -140.47295)
+
+[node name="stump5" parent="Stages/Stage1/Decorations/Stump" unique_id=840956950 instance=ExtResource("20_3h1w1")]
+transform = Transform3D(-9.999999, 0, 0.0025352638, 0, 10, 0, -0.0025352638, 0, -9.999999, 66.19214, -0.16358614, -150.90631)
+
+[node name="stump6" parent="Stages/Stage1/Decorations/Stump" unique_id=1509018049 instance=ExtResource("20_3h1w1")]
+transform = Transform3D(-14.999999, 0, 0.0038028955, 0, 15, 0, -0.0038028955, 0, -14.999999, 15.1054325, 1.3701057, -174.07185)
+
+[node name="Bed" type="Node3D" parent="Stages/Stage1/Decorations" unique_id=2016948455]
+
+[node name="bed1" parent="Stages/Stage1/Decorations/Bed" unique_id=774372238 instance=ExtResource("21_qavbn")]
+transform = Transform3D(4.5818577, 0, 8.888565, 0, 10, 0, -8.888565, 0, 4.5818577, 10.347331, 0, 164.22258)
+
+[node name="bed2" parent="Stages/Stage1/Decorations/Bed" unique_id=1921237190 instance=ExtResource("21_qavbn")]
+transform = Transform3D(-4.5841107, 0, -8.887403, 0, 10, 0, 8.887403, 0, -4.5841107, -10.305696, 0, -164.22519)
+
+[node name="LogStack" type="Node3D" parent="Stages/Stage1/Decorations" unique_id=1801443171]
+
+[node name="log1" parent="Stages/Stage1/Decorations/LogStack" unique_id=21108181 instance=ExtResource("22_c2vyo")]
+transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 150.57541, 0, 68.58163)
+
+[node name="log2" parent="Stages/Stage1/Decorations/LogStack" unique_id=207392459 instance=ExtResource("22_c2vyo")]
+transform = Transform3D(-9.999999, 0, 0.0025352638, 0, 10, 0, -0.0025352638, 0, -9.999999, -150.55801, 0, -68.619804)
 
 [connection signal="body_entered" from="Zones/Zone1" to="." method="_on_zone_1_body_entered"]
 [connection signal="body_entered" from="Zones/Zone2" to="." method="_on_zone_2_body_entered"]
