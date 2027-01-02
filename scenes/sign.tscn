@@ -2,12 +2,15 @@
 
 [ext_resource type="PackedScene" uid="uid://djbxx3e6tq622" path="res://assets/objects/sign.glb" id="1_shbub"]
 [ext_resource type="Script" uid="uid://bw8cvvbet2af0" path="res://scripts/sign.gd" id="2_kd50q"]
+[ext_resource type="FontFile" uid="uid://ckl61c6m5m301" path="res://assets/font/PlaypenSans-VariableFont_wght.ttf" id="3_8yyji"]
 
 [node name="sign2" unique_id=1387621467 instance=ExtResource("1_shbub")]
 script = ExtResource("2_kd50q")
 
 [node name="Label3D" type="Label3D" parent="." index="1" unique_id=249666522]
-transform = Transform3D(-0.99997216, 0, -0.0074577513, 0, 1, 0, 0.0074577513, 0, -0.99997216, 0.009258103, 0.27427188, -0.0836882)
+transform = Transform3D(-0.99997216, 0, -0.0074577513, 0, 1, 0, 0.0074577513, 0, -0.99997216, -0.0030714907, 0.27427188, -0.05398847)
 pixel_size = 0.0005
+text = "Hello my good friend"
+font = ExtResource("3_8yyji")
 autowrap_mode = 3
 width = 380.0
